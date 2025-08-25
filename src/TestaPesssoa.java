@@ -9,16 +9,16 @@ public class TestaPesssoa {
 
         ze.nome = "Zé da Silva";
         ze.idade = 30;
-        System.out.println(ze.nome);
-        System.out.println(ze.idade);
+        ze.imprimirDados();
+        //System.out.println(ze.nome);
+        //System.out.println(ze.idade);
 
         // Cria um objeto 'dandari', preenche os atributos
         // e os imprime
         Pessoa dandari = new Pessoa();
         dandari.nome = "Dandari Rossi";
         dandari.idade = 36;
-        System.out.println(dandari.nome);
-        System.out.println(dandari.idade);
+        dandari.imprimirDados();
 
     }
 
